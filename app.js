@@ -107,6 +107,7 @@ function renderFilters() {
   intentionFilters.querySelectorAll('button').forEach(btn => {
     btn.addEventListener('click', () => {
       state.intention = btn.dataset.intent;
+      state.type = 'all';
       renderFilters();
       renderProducts();
     });
@@ -115,6 +116,7 @@ function renderFilters() {
   typeFilters.querySelectorAll('button').forEach(btn => {
     btn.addEventListener('click', () => {
       state.type = btn.dataset.type;
+      state.intention = 'Todos';
       renderFilters();
       renderProducts();
     });

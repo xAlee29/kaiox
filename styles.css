@@ -286,13 +286,13 @@ button { font-family: inherit; cursor: pointer; }
   transition: transform 0.3s ease;
 }
 .hero-img-side {
-  width: 130px;
+  width: 185px;
   height: auto;
 }
 .hero-img-main {
-  width: 165px;
+  width: 230px;
   height: auto;
-  transform: translateY(-12px);
+  transform: translateY(-16px);
 }
 .hero-img:hover {
   transform: translateY(-8px) scale(1.03);
