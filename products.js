@@ -2,6 +2,7 @@ const PRODUCTS = [
   {
     id: 'cacao-melena',
     name: 'Cacao Melena',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/cacao-melena-1.webp',
     type: 'cacao',
     typeLabel: 'Blend de cacao',
     benefit: 'Foco y claridad',
@@ -13,6 +14,7 @@ const PRODUCTS = [
   {
     id: 'cacao-reishi',
     name: 'Cacao Reishi',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/cacao-reishi-1.webp',
     type: 'cacao',
     typeLabel: 'Blend de cacao',
     benefit: 'Calma y equilibrio',
@@ -24,6 +26,7 @@ const PRODUCTS = [
   {
     id: 'cacao-matcha',
     name: 'Cacao Matcha',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/cacao-matcha-1.webp',
     type: 'cacao',
     typeLabel: 'Blend de cacao',
     benefit: 'Energía y foco',
@@ -35,6 +38,7 @@ const PRODUCTS = [
   {
     id: 'synergy-cacao',
     name: 'Synergy Cacao',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/cacao-sinergy-1.webp',
     type: 'cacao',
     typeLabel: 'Blend de cacao',
     benefit: 'Todo en uno',
@@ -46,6 +50,7 @@ const PRODUCTS = [
   {
     id: 'focus',
     name: 'Focus',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/focus-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Foco y claridad',
@@ -57,6 +62,7 @@ const PRODUCTS = [
   {
     id: 'nitro',
     name: 'Nitro',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/nitro-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Energía y rendimiento',
@@ -68,6 +74,7 @@ const PRODUCTS = [
   {
     id: 'nidra',
     name: 'Nidra',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/nidra-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Descanso',
@@ -79,6 +86,7 @@ const PRODUCTS = [
   {
     id: 'zen',
     name: 'Zen',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/zen-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Equilibrio y calma',
@@ -90,6 +98,7 @@ const PRODUCTS = [
   {
     id: 'aura',
     name: 'Aura',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/aura-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Belleza desde adentro',
@@ -101,6 +110,7 @@ const PRODUCTS = [
   {
     id: 'eros',
     name: 'Eros',
+    image: 'https://kaiox-boceto-alejosss.vercel.app/img/eros-1.webp',
     type: 'adaptogeno',
     typeLabel: 'Adaptógenos',
     benefit: 'Vitalidad',

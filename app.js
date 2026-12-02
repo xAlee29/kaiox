@@ -154,8 +154,7 @@ function renderProducts() {
           <span class="benefit-tag">${p.benefit}</span>
         </div>
         <div class="product-visual ${p.type === 'adaptogeno' ? 'pouch' : ''}">
-          <span>KAIOX</span>
-          <strong>${p.name.toUpperCase()}</strong>
+          <img src="${p.image}" alt="${p.name}" loading="lazy" />
         </div>
         <h3>${p.name}</h3>
         <p class="product-ingredients">${p.ingredients}</p>
@@ -219,9 +218,14 @@ function renderModalContent() {
   const packPrice = getPackPrice(p.price, state.modalPack);
 
   modalBody.innerHTML = `
-    <span class="type-pill">${p.typeLabel}</span>
-    <h2 id="modalTitle" style="margin: 10px 0 6px;">${p.name}</h2>
-    <p style="color: var(--amber); font-weight: 600; margin: 0 0 12px;">${p.benefit}</p>
+    <div style="display:flex; gap:18px; align-items:center; flex-wrap:wrap; margin-bottom:14px;">
+      <img src="${p.image}" alt="${p.name}" style="width:120px; height:120px; object-fit:contain; background:#FAF6F0; border-radius:12px; padding:8px; border:1px solid var(--border-light);" />
+      <div>
+        <span class="type-pill">${p.typeLabel}</span>
+        <h2 id="modalTitle" style="margin: 8px 0 4px;">${p.name}</h2>
+        <p style="color: var(--amber); font-weight: 600; margin: 0;">${p.benefit}</p>
+      </div>
+    </div>
     <p style="margin: 0 0 14px; color: var(--text-muted);">${p.description}</p>
     <p style="font-size: 0.9rem; margin: 0 0 18px;"><strong>Ingredientes:</strong> ${p.ingredients}</p>
     <div>
